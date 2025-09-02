@@ -1,0 +1,229 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  text-align: center;
+  background-color: aliceblue;
+}
+.nav-bar {
+  height: 15%;
+  width: 100%;
+  background-color: #270082;
+  text-align: left;
+  display: flex;
+  flex-direction: row;
+  color: white;
+  justify-content: space-between;
+  padding-top: 30px;
+  padding-left: 20px;
+  position: fixed;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+.links {
+  display: flex;
+  gap: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+}
+a {
+  text-decoration: none;
+  font-size: 20px;
+  color: white;
+}
+a:hover {
+  text-decoration: underline;
+}
+.header-section {
+  background-image: url(hero_image.png);
+  min-height: 600px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.ptext {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+
+  color: white;
+}
+.ptext h1 {
+  margin-bottom: 40px;
+  font-size: 80px;
+}
+.music .span {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+.ptext p {
+  margin-top: 20px;
+}
+.music {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  background-color: #281154;
+}
+.music h1 {
+  color: white;
+  font-size: 30px;
+  margin-top: 30px;
+}
+.music span {
+  color: white;
+  text-align: center;
+  font-weight: 600;
+}
+.music p {
+  color: white;
+}
+.music button {
+  background-color: #dc0000;
+  border: none;
+  color: white;
+  height: 30px;
+  width: 130px;
+}
+button:hover {
+  opacity: 0.7;
+}
+.video p {
+  color: white;
+}
+.movie-collection {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+.movie-collection button {
+  background-color: #270082;
+  width: 80px;
+}
+.video {
+  background-image: url(video.png);
+  min-height: 600px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.ptext2 {
+  position: absolute;
+  top: 450%;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+h2 {
+  margin-bottom: 40px;
+}
+.video span {
+  font-size: 17px;
+  padding: 20px;
+}
+.gift {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 400px;
+  width: 100%;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.gift-about {
+  display: flex;
+  flex-direction: column;
+  padding-left: 30px;
+  text-align: start;
+  gap: 20px;
+}
+/* .gift-about h2,
+p {
+  text-align: start;
+} */
+button {
+  margin-top: 10px;
+  background-color: #270082;
+  border: none;
+  color: white;
+
+  height: 30px;
+  width: 130px;
+}
+.footer1 {
+  background-color: #1b0058;
+  display: flex;
+  justify-content: space-between;
+  height: 150px;
+  align-items: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.footer1 h3,
+h4 {
+  color: white;
+}
+.a {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.footer2 {
+  background-color: #270082;
+  height: 70px;
+}
+.footer2 p {
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  padding-top: 20px;
+}
+.header-section span {
+  font-size: 30px;
+  font-weight: 600;
+}
+.header-section p {
+  font-size: 20px;
+  font-weight: 300;
+  text-align: center;
+}
+.movie-collection h3 {
+  padding-top: 50px;
+  font-weight: 900;
+}
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    height: 400px;
+  }
+
+  .links {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .links a {
+    font-size: 1.2rem;
+  }
+}
